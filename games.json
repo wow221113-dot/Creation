@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "reelhouse-0bee",
+      "publishedAt": 1796219618183,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796219620927
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/reelhouse-0bee-1.0.0-reelhouse-ready-1-.html",
+      "assets": [
+        "reelhouse-0bee-1.0.0-reelhouse-ready-1-.html",
+        "cover-reelhouse-0bee-1796219619881.png"
+      ],
+      "fileName": "reelhouse-ready (1).html",
+      "fileSize": 43991,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-reelhouse-0bee-1796219619881.png",
+      "title": "ReelHouse",
+      "tagline": "#fun #videos",
+      "genre": "Games",
+      "description": "Reelhouse is a private video channel run by a single creator. Only the owner can post, so every video, show and playlist is made just for the people invited to watch. Videos can be up to 30 minutes long, play in their own aspect ratio, and can be split into timed parts so you can jump straight to a moment. Shows keep their own playlists with a set number of videos, and private videos or whole shows can be locked behind an access code. New uploads appear for everyone instantly, and viewers can choose their own theme, colors and playback settings.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796219620927
+    },
+    {
       "id": "tilt-8556",
       "publishedAt": 1795182881516,
       "history": [
