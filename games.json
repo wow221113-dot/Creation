@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "tickly-376c",
+      "publishedAt": 1796326355352,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796326358106
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/tickly-376c-1.0.0-Tickly-Checklist-App.html",
+      "assets": [
+        "tickly-376c-1.0.0-Tickly-Checklist-App.html",
+        "cover-tickly-376c-1796326357113.png"
+      ],
+      "fileName": "Tickly – Checklist App.html",
+      "fileSize": 9725,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-tickly-376c-1796326357113.png",
+      "title": "Tickly",
+      "tagline": "#checklist",
+      "genre": "Games",
+      "description": "Tasks: add with Enter, tick them off, and delete with ×.\nFilters and progress: All, Active and Done tabs, a progress bar with a done count, and a \"Clear completed\" button.\nSaving: your list stays in your browser on that device.\nLook: a clean card layout with a purple gradient, light and dark mode, and a mobile-friendly design.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796326358106
+    },
+    {
       "id": "reelhouse-0bee",
       "publishedAt": 1796219618183,
       "history": [
