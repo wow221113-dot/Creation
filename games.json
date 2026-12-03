@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "crystalmoor-698f",
+      "publishedAt": 1796326733730,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796326736378
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/crystalmoor-698f-1.0.0-Crystalmoor.html",
+      "assets": [
+        "crystalmoor-698f-1.0.0-Crystalmoor.html",
+        "cover-crystalmoor-698f-1796326735248.png"
+      ],
+      "fileName": "Crystalmoor.html",
+      "fileSize": 123203,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-crystalmoor-698f-1796326735248.png",
+      "title": "Crystalmoor",
+      "tagline": "#blockgame #fun",
+      "genre": "Games",
+      "description": "Hunger system\n\nThere's a new food bar of 10 drumsticks on the right above your hotbar, with your hearts on the left. It isn't used in creative.\nHunger drains slowly over time. It drains faster when you sprint, and a little when you jump, mine or attack.\nHealth only regenerates while your hunger is high, at 17 out of 20 or more. A regenerated heart costs some hunger.\nAt 0 hunger you starve and lose health until you're down to 1 heart. You can't sprint below 6.\nRight-click food to eat it. If you aren't hungry, you get \"You aren't hungry\", except the Golden Apple. Food now restores hunger rather than health:\nRaw Meat 3\nApple 4\nBerries 2\nCarrot 3\nPotato 1\nBread 5\nBaked Potato 6\nCooked Meat 8\nBerry Pie 8\nGolden Apple 10, plus 4 hearts\n\nSurvival start\n\nA new survival world now starts with nothing, and an empty hotbar. Items you pick up go into the first free hotbar slot.\nUse your bare hands for wood and dirt, then craft tools in the inventory (E or I).\n\nCrops\n\nNew items: Wheat Seeds, Wheat, Bread (3 Wheat), Carrot, Potato, Baked Potato (Potato plus Coal), and Hoes in four tiers.\nPlanting: use a hoe on grass or dirt to make farmland, then right-click farmland with seeds, a Carrot or a Potato to plant.\nGrowth: crops grow through 4 stages. A stage takes about 30 seconds on average, so a crop is ripe after roughly 90 seconds. Breaking a ripe crop gives the crop plus extra seeds.\n\nWhere crops come from\n\nVillages: every village now has a crop farm, with farmland rows of all three crops in mixed growth stages, water channels, hay bales and torches.\nWild crops: random wheat, carrot and potato patches grow in plains, forests and blossom groves.\nSeeds: tall grass appears across the grassy parts of the world and drops seeds. Breaking grass blocks and opening village chests also gives seeds.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796326736378
+    },
+    {
       "id": "tickly-376c",
       "publishedAt": 1796326355352,
       "history": [
