@@ -59,18 +59,24 @@
       "publishedAt": 1796348829480,
       "history": [
         {
+          "version": "1.0.1",
+          "notes": "-Fixed Bugs",
+          "date": 1796394405759
+        },
+        {
           "version": "1.0.0",
           "notes": "Initial release",
           "date": 1796348833945
         }
       ],
-      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/hairline-7dc8-1.0.0-Hairline.exe",
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/hairline-7dc8-1.0.1-Hairline.exe",
       "assets": [
         "hairline-7dc8-1.0.0-Hairline.exe",
-        "cover-hairline-7dc8-1796348833058.png"
+        "cover-hairline-7dc8-1796348833058.png",
+        "hairline-7dc8-1.0.1-Hairline.exe"
       ],
       "fileName": "Hairline.exe",
-      "fileSize": 11485099,
+      "fileSize": 11486135,
       "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-hairline-7dc8-1796348833058.png",
       "title": "Hairline",
       "tagline": "#crosshair",
@@ -78,8 +84,8 @@
       "description": "34 crosshairs: classics, dots, rings, chevrons, diamonds, hex, starburst, spikes, dashed ring, stadia, sniper and more. Click a card to pick one.\nCustomizing: sliders for size, thickness, gap, opacity, outline, and moving it left/right and up/down. You can also pick a color from the swatches or the custom picker, and toggle a center dot.\nOn screen: it floats above everything, and clicks pass straight through it, so it never blocks your aim.\nTurning it off:\nThe TURN OFF CROSSHAIR button.\nF8 works from inside your game.\nF9 quits the app.\nSaving: your settings are remembered between launches.",
       "color": "#3b5bdb",
       "ageRating": 0,
-      "version": "1.0.0",
-      "updatedAt": 1796348833945
+      "version": "1.0.1",
+      "updatedAt": 1796394405759
     },
     {
       "id": "lantern-ec62",
