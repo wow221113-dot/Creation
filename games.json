@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "lantern-ec62",
+      "publishedAt": 1796347707178,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796347709443
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/lantern-ec62-1.0.0-lantern-offline-scanner.html",
+      "assets": [
+        "lantern-ec62-1.0.0-lantern-offline-scanner.html",
+        "cover-lantern-ec62-1796347708601.png"
+      ],
+      "fileName": "lantern-offline-scanner.html",
+      "fileSize": 23718,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-lantern-ec62-1796347708601.png",
+      "title": "Lantern",
+      "tagline": "#viruschecker",
+      "genre": "Games",
+      "description": "Lantern reads the address itself and looks for the tricks scammers use. Nothing is visited or sent anywhere.\nDocuments, PDFs, scripts and programs are read on this device. The file never leaves it.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796347709443
+    },
+    {
       "id": "jot-22ff",
       "publishedAt": 1796347380680,
       "history": [
