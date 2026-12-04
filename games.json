@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "formly-cb03",
+      "publishedAt": 1796393673558,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796393675930
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/formly-cb03-1.0.0-formly-code-1-.html",
+      "assets": [
+        "formly-cb03-1.0.0-formly-code-1-.html",
+        "cover-formly-cb03-1796393675080.png"
+      ],
+      "fileName": "formly-code (1).html",
+      "fileSize": 26517,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-formly-cb03-1796393675080.png",
+      "title": "Formly",
+      "tagline": "#form #fun",
+      "genre": "Games",
+      "description": "Sign up and sign in: accounts are stored on the device with hashed passwords, so they work with no connection.\nForm builder: it supports short answer, paragraph, multiple choice, checkboxes, dropdown and 1–5 star rating. Each question can be required, duplicated or deleted.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796393675930
+    },
+    {
       "id": "hairline-7dc8",
       "publishedAt": 1796348829480,
       "history": [
