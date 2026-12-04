@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "folio-ec7d",
+      "publishedAt": 1796413015802,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796413018289
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/folio-ec7d-1.0.0-Folio-Resume-Builder.html",
+      "assets": [
+        "folio-ec7d-1.0.0-Folio-Resume-Builder.html",
+        "cover-folio-ec7d-1796413017385.png"
+      ],
+      "fileName": "Folio – Resume Builder.html",
+      "fileSize": 24544,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-folio-ec7d-1796413017385.png",
+      "title": "Folio",
+      "tagline": "#Resume",
+      "genre": "Games",
+      "description": "Fill in your details once, see your resume update as you type, and switch between four designs without retyping a thing.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796413018289
+    },
+    {
       "id": "pet-age-fd14",
       "publishedAt": 1796394299509,
       "history": [
