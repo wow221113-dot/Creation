@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "jot-22ff",
+      "publishedAt": 1796347380680,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796347383736
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/jot-22ff-1.0.0-Jot-Notes.html",
+      "assets": [
+        "jot-22ff-1.0.0-Jot-Notes.html",
+        "cover-jot-22ff-1796347382450.png"
+      ],
+      "fileName": "Jot – Notes.html",
+      "fileSize": 13911,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-jot-22ff-1796347382450.png",
+      "title": "Jot",
+      "tagline": "#notes",
+      "genre": "Games",
+      "description": "Write as many notes as you like\nEverything saves itself as you type\nFind any note with search",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796347383736
+    },
+    {
       "id": "crystalmoor-698f",
       "publishedAt": 1796326733730,
       "history": [
