@@ -1047,18 +1047,24 @@
       "publishedAt": 1790977723840,
       "history": [
         {
+          "version": "1.0.1",
+          "notes": "-Fixed Bugs",
+          "date": 1796510172225
+        },
+        {
           "version": "1.0.0",
           "notes": "Initial release",
           "date": 1790977726130
         }
       ],
-      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/advanced-calculator-5343-1.0.0-calculator.html",
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/advanced-calculator-5343-1.0.1-Plotline-Calculator.html",
       "assets": [
         "advanced-calculator-5343-1.0.0-calculator.html",
-        "cover-advanced-calculator-5343-1790977725591.png"
+        "cover-advanced-calculator-5343-1790977725591.png",
+        "advanced-calculator-5343-1.0.1-Plotline-Calculator.html"
       ],
-      "fileName": "calculator.html",
-      "fileSize": 9215,
+      "fileName": "Plotline Calculator.html",
+      "fileSize": 24041,
       "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-advanced-calculator-5343-1790977725591.png",
       "title": "Advanced Calculator",
       "tagline": "#math #calculator",
@@ -1066,8 +1072,8 @@
       "description": "Math calculations",
       "color": "#3b5bdb",
       "ageRating": 0,
-      "version": "1.0.0",
-      "updatedAt": 1790977726130
+      "version": "1.0.1",
+      "updatedAt": 1796510172225
     }
   ]
 }
