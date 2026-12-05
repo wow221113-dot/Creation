@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "button-forge-97cf",
+      "publishedAt": 1796432472822,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796432476234
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/button-forge-97cf-1.0.0-Button-Forge-Game-GUI-Button-Studio.html",
+      "assets": [
+        "button-forge-97cf-1.0.0-Button-Forge-Game-GUI-Button-Studio.html",
+        "cover-button-forge-97cf-1796432475278.png"
+      ],
+      "fileName": "Button Forge – Game GUI Button Studio.html",
+      "fileSize": 27459,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-button-forge-97cf-1796432475278.png",
+      "title": "Button Forge",
+      "tagline": "#gui",
+      "genre": "Games",
+      "description": "Editor: you can change the text, pick from 24 emojis, set four colors (button, text, outline, gradient), and adjust roundness, outline width, 3D depth and text size.\nPresets: Roblox Blocky, Candy Pop, Fantasy RPG, Sci-Fi Neon, Pixel Retro and Cute Pet.\nLive preview: the button lifts on hover and squishes down when pressed, with a click sound you can switch off.\nReady-made buttons: Play, Shop, Bag, Pets, Battle, Obby, Tycoon, Trade, Daily, Clan, Quests and Settings. Tap one to load it into the editor.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796432476234
+    },
+    {
       "id": "tern-740c",
       "publishedAt": 1796431427158,
       "history": [
