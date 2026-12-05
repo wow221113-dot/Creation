@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "inkwell-3ffa",
+      "publishedAt": 1796508841648,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796508843816
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/inkwell-3ffa-1.0.0-Inkwell-Spelling-Checker.html",
+      "assets": [
+        "inkwell-3ffa-1.0.0-Inkwell-Spelling-Checker.html",
+        "cover-inkwell-3ffa-1796508842932.png"
+      ],
+      "fileName": "Inkwell – Spelling Checker.html",
+      "fileSize": 25500,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-inkwell-3ffa-1796508842932.png",
+      "title": "Inkwell",
+      "tagline": "#spellingcheck",
+      "genre": "Games",
+      "description": "Fixing: each issue is listed with a suggestion you can tap to apply, and \"Fix all\" applies every suggestion at once.\nDisplay: problems are underlined in a highlighted preview, and live word and character counts update as you type.\nPrivacy: everything runs in your browser.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796508843816
+    },
+    {
       "id": "survive-abcb",
       "publishedAt": 1796508306861,
       "history": [
