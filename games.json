@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "wild-facts-0e0b",
+      "publishedAt": 1796430820938,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796430823383
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/wild-facts-0e0b-1.0.0-Wild-Facts-Animal-Explorer.html",
+      "assets": [
+        "wild-facts-0e0b-1.0.0-Wild-Facts-Animal-Explorer.html",
+        "cover-wild-facts-0e0b-1796430822398.png"
+      ],
+      "fileName": "Wild Facts – Animal Explorer.html",
+      "fileSize": 27527,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-wild-facts-0e0b-1796430822398.png",
+      "title": "Wild Facts",
+      "tagline": "#facts #animals",
+      "genre": "Games",
+      "description": "Information: the new animals have the same fields as the old ones: habitat, diet, lifespan, size and fun facts. Adding much more detail per animal, such as conservation status or scientific names, would have to be done per animal, so it also adds up quickly across 71. I wrote the facts from my own knowledge, not from Google.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796430823383
+    },
+    {
       "id": "folio-ec7d",
       "publishedAt": 1796413015802,
       "history": [
