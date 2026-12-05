@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "survive-abcb",
+      "publishedAt": 1796508306861,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796508308638
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/survive-abcb-1.0.0-Survive-Wilderness-Skills-Guide.html",
+      "assets": [
+        "survive-abcb-1.0.0-Survive-Wilderness-Skills-Guide.html",
+        "cover-survive-abcb-1796508308080.png"
+      ],
+      "fileName": "Survive – Wilderness Skills Guide.html",
+      "fileSize": 21624,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-survive-abcb-1796508308080.png",
+      "title": "Survive",
+      "tagline": "#survival",
+      "genre": "Games",
+      "description": "Explore tab: 29 skills in 7 groups (Shelter, Water, Fire, Food, Navigate, First Aid, Signal), with search and filter chips.\nSkill details: each card opens to show when to use it, how long it takes, what gear you need, a mistake to avoid, and step-by-step instructions.\nSurvival tip: this replaces \"Did you know?\" and shows a random tip, with an \"Another tip\" button.\nQuiz: 10 questions on things like the Rule of Threes, seawater, STOP, hypothermia and snakebite, each with a hint and an explanation.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796508308638
+    },
+    {
       "id": "plate-525f",
       "publishedAt": 1796507879159,
       "history": [
