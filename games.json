@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "plate-525f",
+      "publishedAt": 1796507879159,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796507881603
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/plate-525f-1.0.0-Plate-Thumbnail-Studio.html",
+      "assets": [
+        "plate-525f-1.0.0-Plate-Thumbnail-Studio.html",
+        "cover-plate-525f-1796507880927.png"
+      ],
+      "fileName": "Plate – Thumbnail Studio.html",
+      "fileSize": 35744,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-plate-525f-1796507880927.png",
+      "title": "Plate",
+      "tagline": "#yt #thumbnail",
+      "genre": "Games",
+      "description": "Layers: everything is now its own layer. Click one on the canvas to select it, drag to move it, and scroll to resize it. The Edit tab has a layer list with forward, back, duplicate and delete. You can add several photos and rotate or fade any layer.\nText: add as many text layers as you like, in 8 quick styles: Headline, Yellow, Neon, 3D, Pill, Script, Red alert and Plain. You can change the font, colours, size and wrap width.\nGraphics to add: 15 shapes (arrows, curved arrow, scribble underline, starburst, seal, heart, lightning bolt, play button, speech bubble, check, X, ring, banner and more) in any colour, plus 36 emoji stickers.\nPhoto tweaks: brightness, contrast and saturation, a sticker outline, a drop shadow, flip, and the background remover on each photo.\nLayouts and styles: 6 layouts (Photo right, Photo left, Hero centre, Big text, Corner face, Banner) and 12 colour styles, including the new Anime and Ocean.\nBackdrop tab: 10 patterns (new: speed lines, stars, checkerboard, waves, city skyline), plus any image of yours as a blurred, darkened background.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796507881603
+    },
+    {
       "id": "button-forge-97cf",
       "publishedAt": 1796432472822,
       "history": [
