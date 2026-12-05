@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "footprint-d294",
+      "publishedAt": 1796509581144,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796509583093
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/footprint-d294-1.0.0-Footprint-home-layout-build-planner.html",
+      "assets": [
+        "footprint-d294-1.0.0-Footprint-home-layout-build-planner.html",
+        "cover-footprint-d294-1796509582462.png"
+      ],
+      "fileName": "Footprint – home layout & build planner.html",
+      "fileSize": 29998,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-footprint-d294-1796509582462.png",
+      "title": "Footprint",
+      "tagline": "#house",
+      "genre": "Games",
+      "description": "Second floor: In the Layout tab, type the square footage you want (200 to 1,500) and click Add second floor. It builds a bedroom layout of about that size, with a primary suite, two more bedrooms, a bath, an office and stairs. You can also add a stair room on floor 1. Switch between Floor 1 and Floor 2 with the toggle, and floor 1 shows as a faint outline under floor 2. You can drag, resize, add or delete rooms on either floor.\nRealistic plan: Rooms now have wood or tile flooring, doors with swing arcs and windows on the outer walls. Each room is furnished: a sofa and rug in the living room, counters and an island in the kitchen, a tub and toilet in the bath, a bed and nightstands in bedrooms, and a car in the garage.\nHouse designs: The new Exterior tab shows a front view in Modern, Craftsman, Colonial or Ranch. It follows your plan's width, number of floors and whether you have a garage.\nReal costs: The Cost & build tab replaces the old slider with finish level (Standard, Mid-range or Premium) and region (Southeast to West Coast). It starts from 2026 US guides that put new homes at roughly $150–$300 per sq ft, then itemizes ground floor, second floor, garage, kitchen cabinets and appliances, bath fixtures and a 10% contingency. Furniture is priced separately.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796509583093
+    },
+    {
       "id": "inkwell-3ffa",
       "publishedAt": 1796508841648,
       "history": [
