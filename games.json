@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "tern-740c",
+      "publishedAt": 1796431427158,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796431429618
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/tern-740c-1.0.0-Tern-timer-compass-calendar-1-.html",
+      "assets": [
+        "tern-740c-1.0.0-Tern-timer-compass-calendar-1-.html",
+        "cover-tern-740c-1796431428761.png"
+      ],
+      "fileName": "Tern – timer, compass, calendar (1).html",
+      "fileSize": 18246,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-tern-740c-1796431428761.png",
+      "title": "Tern",
+      "tagline": "#fun #timer",
+      "genre": "Games",
+      "description": "Timer: a progress ring with 1, 5, 10 and 25 minute presets and ±1 minute buttons. It has start, pause and reset, and plays a chime when time is up.\nCompass: a rotating dial with degrees and a direction label such as NNE. \"Use my sensor\" turns on your phone's compass. If there's no sensor, you can drag the dial by hand.\nCalendar: a month view that highlights today. You can write a note on any day, and days with notes show a dot. Notes stay on your device.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796431429618
+    },
+    {
       "id": "wild-facts-0e0b",
       "publishedAt": 1796430820938,
       "history": [
