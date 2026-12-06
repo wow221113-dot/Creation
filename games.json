@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "nestegg-85d5",
+      "publishedAt": 1796565048450,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796565050109
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/nestegg-85d5-1.0.0-Nestegg-Savings-Goal-Planner.html",
+      "assets": [
+        "nestegg-85d5-1.0.0-Nestegg-Savings-Goal-Planner.html",
+        "cover-nestegg-85d5-1796565049504.png"
+      ],
+      "fileName": "Nestegg – Savings Goal Planner.html",
+      "fileSize": 16701,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-nestegg-85d5-1796565049504.png",
+      "title": "Nestegg",
+      "tagline": "#save #money",
+      "genre": "Games",
+      "description": "Goals: a total-saved card, then a card per goal with a progress ring and bar. Each goal has quick buttons to add $10, $50 or a custom amount, so you can log savings as you go.\nPlan: for a new goal you enter a name, target, amount already saved and a date. It shows the cost per day, week and month, with a live preview as you type. It also turns the weekly amount into a number of $5 coffees to skip.\nTips and tricks: 14 tips in four groups (Habits, Spending, Mindset, Safety) that you can filter. Examples are pay yourself first, the 24-hour rule and the 52-week challenge.\nHow to build it: a 7-step roadmap covering the data model, tech choices, the savings math, storage, design, motivation features and shipping, plus ideas for later features.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796565050109
+    },
+    {
       "id": "tastely-7b46",
       "publishedAt": 1796564758467,
       "history": [
