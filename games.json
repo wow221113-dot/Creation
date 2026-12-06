@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "tastely-7b46",
+      "publishedAt": 1796564758467,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796564760083
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/tastely-7b46-1.0.0-Tastely-Recipes-from-Every-Kitchen.html",
+      "assets": [
+        "tastely-7b46-1.0.0-Tastely-Recipes-from-Every-Kitchen.html",
+        "cover-tastely-7b46-1796564759524.png"
+      ],
+      "fileName": "Tastely – Recipes from Every Kitchen.html",
+      "fileSize": 21058,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-tastely-7b46-1796564759524.png",
+      "title": "Tastely",
+      "tagline": "#food",
+      "genre": "Games",
+      "description": "New cuisines: Korean (bibimbap, Korean fried chicken), Greek (chicken gyros), Spanish (seafood paella) and Brazilian (pão de queijo).\nMore in existing categories:\nAsian: chicken teriyaki, shoyu ramen\nMiddle Eastern: shakshuka\nAmerican: beef stew\nDessert: tiramisu, churros\nHealthy: berry smoothie bowl, Caesar salad",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796564760083
+    },
+    {
       "id": "footprint-d294",
       "publishedAt": 1796509581144,
       "history": [
