@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "lumen-057f",
+      "publishedAt": 1796585803336,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796585805317
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/lumen-057f-1.0.0-Lumen-Studio.html",
+      "assets": [
+        "lumen-057f-1.0.0-Lumen-Studio.html",
+        "cover-lumen-057f-1796585804662.png"
+      ],
+      "fileName": "Lumen Studio.html",
+      "fileSize": 52053,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-lumen-057f-1796585804662.png",
+      "title": "Lumen",
+      "tagline": "#editing",
+      "genre": "Games",
+      "description": "Trim: every clip has two light edge handles on the timeline. Drag the left edge to cut the start, or the right edge to cut the end. The preview jumps to the new in or out point as you drag, and later clips close the gap. This works for photos too, where the edges change how long the photo shows. The trim sliders in the Clips tab still work and stay in sync.\nMove back or forward: drag the middle of a clip left or right and let go, and it drops into that position. The ◀ Earlier and Later ▶ buttons in the Clips tab do the same thing.\nSplit: move the playhead inside a clip and press ✂ Split next to + Add clip. It cuts the clip in two, and you can then delete, trim or move each piece. The new piece starts with a plain cut and no keyframes.\nUndo: trims, moves and splits can all be undone with Ctrl+Z.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796585805317
+    },
+    {
       "id": "nestegg-85d5",
       "publishedAt": 1796565048450,
       "history": [
