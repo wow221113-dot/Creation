@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "nest-f085",
+      "publishedAt": 1796612894697,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796612896469
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/nest-f085-1.0.0-Nest-Home-Land-Finder.html",
+      "assets": [
+        "nest-f085-1.0.0-Nest-Home-Land-Finder.html",
+        "cover-nest-f085-1796612895878.png"
+      ],
+      "fileName": "Nest – Home & Land Finder.html",
+      "fileSize": 13086,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-nest-f085-1796612895878.png",
+      "title": "Nest",
+      "tagline": "#home",
+      "genre": "Games",
+      "description": "Default: the minimum starts at 1 acre. Set it to \"any size\" if you want smaller lots.\nRange: if you enter a minimum larger than the maximum, the app swaps them for you.\nWhere it applies: the lot size is sent to both the Zillow and Redfin buttons. If a site ignores the lot filter, you can set it there.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796612896469
+    },
+    {
       "id": "preppath-f2eb",
       "publishedAt": 1796608896030,
       "history": [
