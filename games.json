@@ -1,6 +1,33 @@
 {
   "games": [
     {
+      "id": "preppath-f2eb",
+      "publishedAt": 1796608896030,
+      "history": [
+        {
+          "version": "1.0.0",
+          "notes": "Initial release",
+          "date": 1796608897646
+        }
+      ],
+      "fileUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/preppath-f2eb-1.0.0-PrepPath-ACT-SAT-Practice.html",
+      "assets": [
+        "preppath-f2eb-1.0.0-PrepPath-ACT-SAT-Practice.html",
+        "cover-preppath-f2eb-1796608897114.png"
+      ],
+      "fileName": "PrepPath – ACT & SAT Practice.html",
+      "fileSize": 80971,
+      "coverUrl": "https://github.com/wow221113-dot/Creation/releases/download/game-files/cover-preppath-f2eb-1796608897114.png",
+      "title": "PrepPath",
+      "tagline": "#act #math",
+      "genre": "Games",
+      "description": "Math (7 new skills): distance formula, function composition, polygon angles, combinations, powers of i, logarithms, and circumference. All math skills use random numbers, so they don't repeat the same question.\nEnglish (7 new skills): these build questions from big word lists, so they produce hundreds of different questions. They cover tricky subject–verb agreement, joining sentences (semicolons and comma splices), word choice, prepositions, verb forms, parallel lists, transitions, and possessives.\nReading (7 new skills): Vocabulary in Context (about 48 questions) and four new skills covering 12 new passages with 36 questions in total.",
+      "color": "#3b5bdb",
+      "ageRating": 0,
+      "version": "1.0.0",
+      "updatedAt": 1796608897646
+    },
+    {
       "id": "lumen-057f",
       "publishedAt": 1796585803336,
       "history": [
